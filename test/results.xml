@@ -1,0 +1,8 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1797228331" />
+    <testcase name="test_uart_tx" classname="test" file="/home/prajeet/JS_ASIC/toy/tt-toy/test/test.py" lineno="129" time="0.05090928077697754" sim_time_ns="18710.0" ratio_time="367516.48647256347" />
+    <testcase name="test_spi_tx" classname="test" file="/home/prajeet/JS_ASIC/toy/tt-toy/test/test.py" lineno="145" time="0.02908492088317871" sim_time_ns="11150.0" ratio_time="383360.1626349485" />
+    <testcase name="test_random_programs" classname="test" file="/home/prajeet/JS_ASIC/toy/tt-toy/test/test.py" lineno="160" time="0.3994321823120117" sim_time_ns="158050.0" ratio_time="395686.6947604665" />
+  </testsuite>
+</testsuites>
