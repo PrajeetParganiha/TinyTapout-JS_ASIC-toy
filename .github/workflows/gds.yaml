@@ -41,13 +41,7 @@ jobs:
     needs: gds
     runs-on: ubuntu-24.04
     permissions:
-      actions: write # to remove stale Pages artifacts before deployment
       pages: write # to deploy to Pages
       id-token: write # to verify the deployment originates from an appropriate source
     steps:
-      - name: Remove stale GitHub Pages artifact
-        uses: actions/delete-artifact@v4
-        with:
-          name: github-pages
-
       - uses: TinyTapeout/tt-gds-action/viewer@ihp-cmos5l
